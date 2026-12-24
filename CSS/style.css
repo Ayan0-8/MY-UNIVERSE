@@ -11,6 +11,39 @@ body {
     --accent-eyebrow: #f4f4f5;
 }
 
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.home-page{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)),
+    url("Images/nebula01.jpg");
+    background-position: center center;
+    background-size: cover;
+    background-attachment:cover;
+}
+
+.home{
+    flex:1;
+}
+
+.hero {
+    color: var(--accent-hero);
+    display: flex;
+    text-align: center;
+    align-items: center;
+    min-height: 85vh;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+}
+
 a {
     text-decoration: none;
     color: var(--accent);
@@ -26,8 +59,8 @@ a {
 
 .eyebrow{
     color: var(--accent-eyebrow);
-    font-size: 60spx;
-    font-weight: 7s00;
+    font-size: 60px;
+    font-weight: 700;
     letter-spacing: 4px;
     text-transform: uppercase;
     }
@@ -61,25 +94,6 @@ a {
 
 .hero h1{
     color: var(--accent);
-}
-
-.hero {
-    color: var(--accent-hero);
-    display: flex;
-    text-align: center;
-    align-items: center;
-    min-height: 85vh;
-    justify-content: center;
-    gap: 20px;
-    flex-direction: column;
-    background: radial-gradient(circle at 100% 0%, var(--accent) 0%, #3F00A0 25%, black 70%);
-}
-
-* {
-    font-family: 'Poppins', sans-serif;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
 }
 
 .primary-btn{
@@ -119,6 +133,154 @@ a {
     align-items: center;
 }
 
+.footer{
+    text-align: center;
+    padding:10px 8%;
+    border-top  : 1px solid var(--accent);
+    background: #0c0b14;   
+}
+
+.footer h3 {
+    color: var(--accent);
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.footer p{
+    color: var(--accent-hero);
+    font-size: 10px;
+}
+
+.hero .que{
+    font-size : 12px;
+    color: var(--accent-hero);
+}
+
+.about-page{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.55),rgba(0, 0, 0, 0.55)),
+                    url("Images/universe.png");
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+.about{
+    color: var(--accent-hover);
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    align-items: flex-start;
+    min-height: 60vh;
+    justify-content: flex-start;
+    gap: 20px;
+    padding:10px;
+}
+
+.about-me,
+.about-journey,
+.about-interests,
+.about-goals {
+    text-align: left;
+    padding: 20px 10%;
+    margin: 0;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.about h1,
+.about h2{
+    margin-bottom: 20px;
+    color: #fff;
+    text-shadow:
+        0 0 8px rgba(152, 140, 255, 0.45),
+        0 0 20px rgba(152, 140, 255, 0.2);
+    transition: text-shadow 0.3s ease;
+}
+
+.about h1:hover,
+.about h2:hover {
+    text-shadow:
+        0 0 12px rgba(152, 140, 255, 0.8),
+        0 0 30px rgba(152, 140, 255, 0.45);
+}
+
+
+.about h1{
+    font-size: 2.5rem;
+}
+
+.about h2{
+    font-size: 1.8rem;
+}
+.about-me{
+    max-width: 850px;
+}
+
+.about-highlight{
+    color: var(--accent-hover);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.about p{
+    text-align: left;
+    line-height:1.7;
+    margin-bottom:12px;
+}
+
+.about-journey,
+.about-goals,
+.about-interests{
+    border-top: 1px solid rgba(152, 140, 255, 0.25);
+}
+
+.about-me,
+.about-journey,
+.about-interests,
+.about-goals{
+    animation: fadeIn 1s ease both;
+}
+
+.about-journey{animation-delay: 0.15s;}
+.about-interests{animation-delay:0.3s;}
+.about-goals{animation-delay:0.45s;}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.project-page{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+                        url("Images/projectneb.png");
+    background-position:center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.project{
+    flex: 1;
+    color: var(--accent-hover);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    min-height: 60vh;
+    justify-content: center;
+    gap: 20px;
+    padding:10px;
+}
 .projects{
     padding:30px 8%;
     text-align: center;
@@ -133,35 +295,51 @@ a {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    border:1px solid #29243d;
     border-radius:12px;
-    padding:25px;
+    padding:16px 18px;
     transition:0.3s ease;
+    background: rgba(12, 11, 20, 0.65);
+    border: 1px solid rgba(152, 140, 255, 0.55);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.45);
 }
 
 .project-card:hover{
-    transform: translateY(-4px);
-    box-shadow: 0 8px 25px rgba(152, 140, 255, 0.18);
+    transform: translateY(-6px);
+    box-shadow:
+        0 8px 25px rgba(152, 140, 255, 0.2),
+        0 0 20px rgba(152, 140, 255, 0.12);
     border-color: var(--accent);
-    background :#0c0b14;
+    background: rgba(18, 15, 35, 0.85);
+}
+
+.project-intro{
+    color: var(--accent-eyebrow);
+    font-size: 16px;
+    max-width: 550px;
+    line-height: 1.7;
 }
 
 .project-card h3{
+    line-height: 1.35;
     color:white;
     font-size:20px;
+    text-shadow:0 0 12px rgba(152, 140, 255, 0.25);
 }
 
 .project-card p{
     color: #a6a3b8;
     font-size:16px;
+    margin: 0 0 6px;
 }
 
-.tech{
-    color:var(--accent);
+.project-card .tech{
+    color: var(--accent);
     font-size:14px;
+    margin: 0 0 6px;
 }
 
 .project-card a{
+    margin-top: 6px;
     color:var(--accent);
     text-decoration: none;
     transition:0.3s;
@@ -179,25 +357,82 @@ a {
     margin: 40px auto 0;
 }
 
-.footer{
-    text-align: center;
-    padding:15px 8%;
-    border-top  : 1px solid var(--accent);
-    background: #0c0b14;   
+.skill-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url("Images/black.png");
+    background-size: cover;
+    background-position:center center;
+    background-attachment: fixed;
 }
 
-.footer h3 {
-    color: var(--accent);
-    font-size: 18px;
-    letter-spacing: 2px;
-    margin-bottom: 8px;
+.skills{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 10%;
+    color: var(--accent-hover);
 }
 
-.footer p{
-    color: var(--accent-hero);
-    font-size: 12px;
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    width: 100%;
+    max-width: 1000px;
 }
 
+.skill-card {
+    background: rgba(12, 11, 20, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(152, 140, 255, 0.25);
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.skill-tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.skill-tags span{
+    padding: 8px 16px;
+    border: 1px solid rgba(152, 140, 255, 0.3);
+    border-radius: 20px;
+    background: rgba(152, 140, 255, 0.08);
+    color: var(--accent-hover);
+    font-size: 14px;
+    transition: 0.3 ease;
+}
+
+.skill-tags span:hover{
+    background: rgba(152, 140, 255, 0.2);
+    border-color: var(--accent);
+    box-shadow: 0 0 12px rgba(152, 140, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.contact-page{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
 @media screen and (max-width: 768px) {  
             .hero{
                 background: radial-gradient(circle at 100% 0%, var(--accent) 0%, #3F00A0 10%, black 70%);
@@ -214,5 +449,8 @@ a {
             }
             .project-grid{
                 grid-template-columns : 1fr;
+            }
+            .skills-container {
+                grid-template-columns: 1fr;
             }
 }
