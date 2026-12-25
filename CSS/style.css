@@ -23,14 +23,37 @@ body {
     display: flex;
     flex-direction: column;
     background-image:linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)),
-    url("Images/nebula01.jpg");
+                    url("Images/home.jpg");
     background-position: center center;
     background-size: cover;
-    background-attachment:cover;
+    background-attachment:fixed;
 }
 
 .home{
     flex:1;
+}
+
+.logo{
+    color: var(--accent-eyebrow);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.navbar{
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+
+.navbar a:hover{
+    color: var(--accent-hover);
+    }
+
+a {
+    text-decoration: none;
+    color: var(--accent);
 }
 
 .hero {
@@ -44,25 +67,13 @@ body {
     flex-direction: column;
 }
 
-a {
-    text-decoration: none;
-    color: var(--accent);
-}
-
-.logo{
-    color: var(--accent-eyebrow);
-    font-size: 20px;
-    font-weight: 600;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
 .eyebrow{
     color: var(--accent-eyebrow);
-    font-size: 60px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 4px;
     text-transform: uppercase;
+    margin-bottom: 12px;
     }
 
 .header{
@@ -73,17 +84,7 @@ a {
 
     }
 
-.navbar{
-        display: flex;
-        align-items: center;
-        gap: 25px;
-    }
-
-.navbar a:hover{
-        color: var(--accent-hover);
-        }
-
- .hero p {
+.hero p {
     color: var(--accent-hero);
     font-size: 16px;
     font-weight: 500;
@@ -159,7 +160,7 @@ a {
 
 .about-page{
     background-image:linear-gradient(rgba(0, 0, 0, 0.55),rgba(0, 0, 0, 0.55)),
-                    url("Images/universe.png");
+                    url("Images/about-page.png");
     background-size: cover;
     background-position: center center;
     background-attachment: fixed;
@@ -362,7 +363,7 @@ a {
     display: flex;
     flex-direction: column;
     background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-                url("Images/black.png");
+                url("Images/skill.png");
     background-size: cover;
     background-position:center center;
     background-attachment: fixed;
@@ -410,7 +411,7 @@ a {
     background: rgba(152, 140, 255, 0.08);
     color: var(--accent-hover);
     font-size: 14px;
-    transition: 0.3 ease;
+    transition: 0.3s ease;
 }
 
 .skill-tags span:hover{
@@ -424,6 +425,11 @@ a {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url("Images/contact.png");
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
 }
 
 .contact{
@@ -433,6 +439,56 @@ a {
     justify-content: center;
     align-items: center;
 }
+
+.contact-intro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.contact-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 60%;
+    max-width: 1000px;
+}
+
+.contact-card{
+    background: rgba(12, 9, 20, 0.4);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--accent);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.contact-intro h1 {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 15px;
+}
+.contact-intro .eyebrow{
+    font-size: 12px;
+}
+
+.contact-intro p{
+    color: var(--accent-hero);
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.contact-card:hover{
+    background: rgba(89, 78, 172, 0.3);
+    border-color: var(--accent);
+    box-shadow: 0 0 12px rgba(152, 140, 255, 0.2);
+    transform: translateY(-3px);
+
+}
+
 @media screen and (max-width: 768px) {  
             .hero{
                 background: radial-gradient(circle at 100% 0%, var(--accent) 0%, #3F00A0 10%, black 70%);
@@ -451,6 +507,9 @@ a {
                 grid-template-columns : 1fr;
             }
             .skills-container {
+                grid-template-columns: 1fr;
+            }
+            .contact-container{
                 grid-template-columns: 1fr;
             }
 }
