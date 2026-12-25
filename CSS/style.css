@@ -1,9 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: #08090e;
     color : white;
     }
+
 :root{
     --accent: #988cff;
     --accent-hover: #DCD6FF;
@@ -51,6 +56,10 @@ body {
     color: var(--accent-hover);
     }
 
+.navbar a[aria-current="page"] {
+    color: var(--accent-hover);
+}
+
 a {
     text-decoration: none;
     color: var(--accent);
@@ -81,8 +90,20 @@ a {
       justify-content: space-between;
       padding : 0 8% 0 8%;
       border-bottom: 1px solid rgb(255, 255, 255);
-
     }
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--accent);
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.navbar.active {
+    display: flex;
+}
 
 .hero p {
     color: var(--accent-hero);
@@ -235,17 +256,6 @@ a {
 .about-interests{
     border-top: 1px solid rgba(152, 140, 255, 0.25);
 }
-
-.about-me,
-.about-journey,
-.about-interests,
-.about-goals{
-    animation: fadeIn 1s ease both;
-}
-
-.about-journey{animation-delay: 0.15s;}
-.about-interests{animation-delay:0.3s;}
-.about-goals{animation-delay:0.45s;}
 
 @keyframes fadeIn {
     from {
@@ -489,27 +499,70 @@ a {
 
 }
 
-@media screen and (max-width: 768px) {  
-            .hero{
-                background: radial-gradient(circle at 100% 0%, var(--accent) 0%, #3F00A0 10%, black 70%);
-            }
-            .navbar{
-                display: flex;
-                flex-wrap: wrap;
-                gap: 12px;
-            }
-            .header{
-                align-items: center;
-                flex-direction: column;
-                padding: 12px 10px;
-            }
-            .project-grid{
-                grid-template-columns : 1fr;
-            }
-            .skills-container {
-                grid-template-columns: 1fr;
-            }
-            .contact-container{
-                grid-template-columns: 1fr;
-            }
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
 }
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.about-journey.reveal {
+    transition-delay: 0.15s;
+}
+
+.about-interests.reveal {
+    transition-delay: 0.25s;
+}
+
+.about-goals.reveal {
+    transition-delay: 0.30s;
+}
+
+@media screen and (max-width: 768px) {
+            .header {
+                position: relative;
+                align-items: center;
+                flex-direction: row;
+                flex-wrap: wrap;
+                padding: 12px 5%;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .navbar {
+                display: none;
+                position: absolute;
+                top: 100%;
+                right: 0;
+                width: 200px;
+
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+
+                padding: 20px;
+                background: rgba(8, 9, 14, 0.95);
+                backdrop-filter: blur(12px);
+
+                border: 1px solid var(--accent);
+                border-radius: 12px;
+                z-index: 100;
+            }
+
+            .navbar.active {
+                display: flex;
+            }
+
+            .project-grid,
+            .skills-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+    
+            }
+        }

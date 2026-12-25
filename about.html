@@ -5,12 +5,19 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>ABOUT ME</title>
         <meta name="description" content="Learn about VOID's journey into programming, interests in cloud security, and future goals as a developer.">
-        <link rel="icon" href="Images/favicon.ico">
         <link rel="stylesheet" href="CSS/style.css">
     </head>
 <body class="about-page">
     <header class="header">
     <a href="portfolio.html" class="logo">VOID</a>
+
+    <button class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-navigation">
+        ☰
+    </button>
 
     <nav class="navbar" aria-label="Main Navigation">
         <a href="portfolio.html">Home</a>
@@ -23,7 +30,7 @@
     </header>
 
     <main class ="about">
-    <section class="about-me">
+    <section class="about-me reveal" >
         <h1> A little About Me</h1>
         <p>Hello! I'm a computer science student.</p> 
         <p>VOID is my developer alias.</p>
@@ -31,7 +38,7 @@
         <p>I'm mainly interested in Cloud Security and always curious to learn more about technology.</p>
         <p class="about-highlight">I want to be a skilled and respected developer</p>
     </section>
-    <section class="about-journey">
+    <section class="about-journey reveal">
         <h2>How I Became a Programmer</h2>
         <p>My interest in coding started with Minecraft Redstone.</p>
         <p>I used to watch videos of people building amazing Redstone mechanisms and tried recreating some of them myself. </p>
@@ -46,7 +53,7 @@
         <p>The evolution of AI and the use of VFX in movies also inspired me to learn more about 
             coding and explore the vast world of software engineering.</p>
     </section>
-    <section class="about-interests">
+    <section class="about-interests reveal">
         <h2>My Interests</h2>
         <p>Among the different fields of technology, cybersecurity and cloud computing are the ones that interest me the most.</p>
         <p>I'm curious about how cloud infrastructure works, how large amounts of data are stored and managed,
@@ -57,7 +64,7 @@
         <p>I'm still exploring and learning, but this is one field I genuinely want to dive deeper into.</p>
     </section>
     
-    <section class="about-goals">
+    <section class="about-goals reveal">
         <h2>My Future Goals</h2>
         <p>Long term, I want to be a developer people actually trust—someone who keeps leveling up, builds useful things, 
             and can stand on my own two feet.</p>
@@ -76,5 +83,6 @@
         <p>© 2026 VOID. All rights reserved.</p>
         </div>
     </footer>
+    <script src="JS/script.js"></script>
 </body>
 </html>
