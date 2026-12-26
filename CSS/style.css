@@ -489,6 +489,7 @@ a {
     font-size: 16px;
     font-weight: 600;
     margin-bottom: 12px;
+    padding: 8px 16px;
 }
 
 .contact-card:hover{
