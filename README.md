@@ -6,6 +6,11 @@ I'm building this website to introduce myself, showcase the projects I create, a
 
 This portfolio is part of my learning journey in web development. It reflects what I've learned so far and how I continue improving my skills through practical projects.
 
+## 🌐 Live Website
+
+**Explore the portfolio:**  
+[VOID — My Universe](https://ayan0-8.github.io/MY-UNIVERSE/)
+
 ## ✨ What's Inside?
 
 - **Home** – A short introduction to me.
@@ -57,7 +62,7 @@ Want to explore the portfolio on your computer?
    ```
 
 2. Open the project folder.
-3. Open `portfolio.html` in your browser.
+3. Open `index.html` in your browser.
 
 No additional dependencies or installation steps are required.
 
