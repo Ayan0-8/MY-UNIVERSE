@@ -38,7 +38,7 @@ MY UNIVERSE/
 │   └── style.css
 ├── JS/
 │   └── script.js
-├── portfolio.html
+├── index.html
 ├── about.html
 ├── projects.html
 ├── skills.html
